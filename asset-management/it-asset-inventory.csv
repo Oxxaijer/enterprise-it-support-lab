@@ -1,0 +1,11 @@
+Asset ID,Device Type,Brand,Model,Assigned User,Department,Status,Location,Notes
+IT001,Laptop,Dell,Latitude 5420,John Smith,Finance,In Use,London Office,Working normally
+IT002,Monitor,HP,E243,Sarah James,HR,In Use,London Office,HDMI connected
+IT003,Laptop,Lenovo,ThinkPad T14,Michael Brown,IT,Spare,IT Storage,Ready for assignment
+IT004,Printer,HP,LaserJet Pro,Shared Device,Admin,Active,Floor 2,Network printer
+IT005,Laptop,Dell,XPS 13,Emma Wilson,Marketing,In Use,Manchester Office,Battery recently replaced
+IT006,Laptop,Apple,MacBook Air,Daniel Moore,Executive,In Use,London Office,macOS device
+IT007,Monitor,Dell,P2422H,Olivia Taylor,Sales,In Use,Birmingham Office,Dual monitor setup
+IT008,Laptop,Lenovo,ThinkPad X1,New Hire,Operations,Ready,IT Storage,Awaiting setup
+IT009,Keyboard,Logitech,K120,Spare Pool,IT,Spare,IT Room,USB wired keyboard
+IT010,Docking Station,Dell,WD19,Grace Hall,Finance,In Use,London Office,Connected to Dell laptop
